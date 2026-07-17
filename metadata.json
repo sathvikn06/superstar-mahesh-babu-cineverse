@@ -1,0 +1,6 @@
+{
+  "name": "Mahesh Babu Multiverse",
+  "description": "An ultra-immersive cinematic web application dedicated to the filmography of Superstar Mahesh Babu, featuring interactive galleries, character vaults, and dynamic video hubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
